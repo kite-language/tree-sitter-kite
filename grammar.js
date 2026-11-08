@@ -2,7 +2,7 @@
  * @file Kite grammar for tree-sitter
  * @license MIT
  *
- * Kite (https://github.com/yo-le-zz/Kite) is an indentation-based,
+ * Kite (https://github.com/kite-language/kite) is an indentation-based,
  * ahead-of-time compiled language: readable like Python, fast like C.
  * Blocks are delimited like Python's, so this grammar uses an external
  * scanner (src/scanner.c) to emit NEWLINE/INDENT/DEDENT tokens, mirroring

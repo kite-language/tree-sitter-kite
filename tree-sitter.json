@@ -15,7 +15,7 @@
     }
   ],
   "metadata": {
-    "version": "0.3.0",
+    "version": "1.0.0",
     "license": "MIT",
     "description": "Tree-sitter grammar for the Kite programming language",
     "authors": [
@@ -24,7 +24,7 @@
       }
     ],
     "links": {
-      "repository": "https://github.com/yo-le-zz/tree-sitter-kite"
+      "repository": "https://github.com/kite-language/tree-sitter-kite"
     }
   }
 }

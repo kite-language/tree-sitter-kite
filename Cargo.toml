@@ -1,11 +1,11 @@
 [package]
 name = "tree-sitter-kite"
 description = "Kite grammar for the tree-sitter parsing library"
-version = "0.3.0"
+version = "1.0.0"
 authors = ["yo-le-zz"]
 license = "MIT"
 readme = "README.md"
-repository = "https://github.com/yo-le-zz/tree-sitter-kite"
+repository = "https://github.com/kite-language/tree-sitter-kite"
 edition = "2021"
 autoexamples = false
 
